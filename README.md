@@ -33,7 +33,6 @@ It also includes an interactive **Streamlit dashboard** to explore and analyze t
 | LightGBM | Machine Learning regression model |
 | Joblib | Saving trained models |
 | Streamlit | Interactive dashboard |
-| Jupyter Notebook | Data exploration and experimentation |
 
 ## 🧠 Machine Learning Workflow
 
