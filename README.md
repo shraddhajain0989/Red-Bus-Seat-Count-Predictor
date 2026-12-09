@@ -11,7 +11,6 @@ This project analyzes historical journey and transaction information to predict 
 It also includes an interactive **Streamlit dashboard** to explore and analyze the generated predictions.
 
 ## 🎯 Key Features
-
 - Predicts final seat counts using a LightGBM regression model.
 - Performs feature engineering on historical booking and search data.
 - Uses a 10-fold ensemble for prediction.
